@@ -44,6 +44,7 @@ Please stick to facts and avoid theories about what is happening or why. Softwar
 ### 1. Steps to Reproduce
 
 * keep this as short as possible, and as easy to do as possible by reproducing your own issue with current code from a Moqui Ecosystem repository; even if small changes are needed to a screen, service, etc this makes easier to reproduce than trying to incorporate custom code with all sorts of dependencies
+* the steps to reproduce that you include will often be different from how you originally found the issue because they should be written so that a moderator can easily follow them to reproduce the issue
 * which Moqui components are you using and which versions (release number or date of last git pull)?
 * which configuration changes are needed to reproduce the issue?
 * which code (artifact) changes are needed to reproduce the issue?
