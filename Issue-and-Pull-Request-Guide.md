@@ -6,7 +6,7 @@ Issues and pull requests are the primary form of contribution for most users and
 Moderators have a number of concerns to consider for each issue and pull requests:
 
 * Quality
-  * quality is only meaningful within a context, the 'purpose' in the term fitness for a purpose
+  * quality is only meaningful within a context, the 'purpose' in the term 'fitness for a purpose'
   * understanding the context is necessary for both writing code and for reviewing and testing code
   * in an ecosystem of projects that covers a wide range of technical and business functionality context can vary a great deal and is necessary to communicate effectively and to ensure a solution is adequate for the context
   * technical context must be very specific given the wide variety of deployment approaches, external systems and tools, custom code, and so on
@@ -28,4 +28,28 @@ High quality issues contain adequate information to quickly and easily understan
 
 As with any open source project it is a volunteer (unpaid) effort to research and fix issues, and sometimes even more effort to research, test, and offer feedback on pull requests. The easier you make it to understand, reproduce, and test your issue or pull request the more likely it is to be resolved in a timely manner (or at all).
 
-## Information to Include
+## Information to Include for Bugs and General Issues
+
+All issues and pull requests should include this information.
+
+1. Steps to Reproduce
+  * keep this as short as possible, and as easy to do as possible by reproducing your own issue with current code from a Moqui Ecosystem repository; even if small changes are needed to a screen, service, etc this makes easier to reproduce than trying to incorporate custom code with all sorts of dependencies
+  * which Moqui components are you using and which versions (release number or date of last git pull)?
+  * which configuration changes are needed to reproduce the issue?
+  * which code (artifact) changes are needed to reproduce the issue?
+  * if applicable describe user interactions including: 
+    * specific URLs (with path and parameter, preferably from localhost as in a dev/test environment)
+    * specific links, button, etc labels
+    * specific data entered
+  * if applicable include full system interactions such as curl commands for REST requests
+2. What Happened
+  * describe the current behavior you observed
+  * include all error message text (copy from browser or log and paste into the issue or pull request)
+  * attach a log file or section from the log if applicable
+  * use screen shots ONLY if the text cannot be pasted into the issue, for example to show how something is displayed in a browser than can't be expressed in plain text
+3. What Should Have Happened
+  * describe the difference between what you observed and what should have happened
+
+It is okay to describe why you think this is happening and what you think could be done to fix it, but please understand that a moderator will never accept your explanation and act on it without reproducing the issue, doing whatever is needed to fix it, and testing the result.
+
+
