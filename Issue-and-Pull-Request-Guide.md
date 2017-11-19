@@ -36,7 +36,9 @@ As with any open source project it is a volunteer (unpaid) effort to research an
 
 ## Bugs and General Issues
 
-All issues and pull requests should include this information.
+All issues and pull requests should include this information. Please consider that collaborating remotely requires a lot more detail than in person and it is best to include detail up front rather than waiting for a clarifying question from a moderator. 
+
+Please stick to facts and avoid theories about what is happening or why. Software is generally deterministic so a given starting state and input will always result in a consistent ending state and/or output. If you are having trouble finding the cause of an issue or fixes aren't making a different the first step is to throw out theories and start researching code and doing tests as needed to prove or disprove theories.
 
 ### 1. Steps to Reproduce
 
