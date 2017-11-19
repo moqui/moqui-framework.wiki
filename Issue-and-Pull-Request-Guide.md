@@ -5,30 +5,36 @@ Issues and pull requests are the primary form of contribution for most users and
 
 Moderators have a number of concerns to consider for each issue and pull requests:
 
-* Quality
-  * quality is only meaningful within a context, the 'purpose' in the term 'fitness for a purpose'
-  * understanding the context is necessary for both writing code and for reviewing and testing code
-  * in an ecosystem of projects that covers a wide range of technical and business functionality context can vary a great deal and is necessary to communicate effectively and to ensure a solution is adequate for the context
-  * technical context must be very specific given the wide variety of deployment approaches, external systems and tools, custom code, and so on
-  * business context can be more difficult but describing it in terms of business activities or a series of business activities (business process) can be helpful; each activity should be described in terms of an actor and an action (see <http://www.dejc.com/HEMP.html> for more detail)
-  * given a context a test scenario can be defined and run
-  * nothing should be committed or merged without a test defined and run
-  * automated tests are preferred but manual tests are still the practice for many things
-* Backward Compatibility
-  * basically, don't break existing functionality
-  * in the Moqui Ecosystem there are various projects at the framework, business artifact, and application levels and changes made need to respect other code (or artifacts) that use it
-  * in some cases to fix an issue or support new functionality backwards compatibility cannot be maintained
-  * if non-backward compatible changes are necessary they need to be mentioned in release notes and higher level code and artifacts (possible in other repositories in the ecosystem) need to be updated for the change
-* Intellectual Property
-  * IP clearance is required for all code and other artifacts so users can trust that their usage of the software will not be encumbered by legal issues
-  * Moqui Ecosystem projects use a combination of the CC0 copyright waiver and a patent waiver
-  * all code contributions must come from GitHub users who have signed the AUTHORS file by adding themselves to it using a git commit by to their GitHub user
+### Quality
+
+* quality is only meaningful within a context, the 'purpose' in the term 'fitness for a purpose'
+* understanding the context is necessary for both writing code and for reviewing and testing code
+* in an ecosystem of projects that covers a wide range of technical and business functionality context can vary a great deal and is necessary to communicate effectively and to ensure a solution is adequate for the context
+* technical context must be very specific given the wide variety of deployment approaches, external systems and tools, custom code, and so on
+* business context can be more difficult but describing it in terms of business activities or a series of business activities (business process) can be helpful; each activity should be described in terms of an actor and an action (see <http://www.dejc.com/HEMP.html> for more detail)
+* given a context a test scenario can be defined and run
+* nothing should be committed or merged without a test defined and run
+* automated tests are preferred but manual tests are still the practice for many things
+
+### Backward Compatibility
+
+* basically, don't break existing functionality
+* in the Moqui Ecosystem there are various projects at the framework, business artifact, and application levels and changes made need to respect other code (or artifacts) that use it
+* in some cases to fix an issue or support new functionality backwards compatibility cannot be maintained
+* if non-backward compatible changes are necessary they need to be mentioned in release notes and higher level code and artifacts (possible in other repositories in the ecosystem) need to be updated for the change
+
+### Intellectual Property
+
+* IP clearance is required for all code and other artifacts so users can trust that their usage of the software will not be encumbered by legal issues
+* Moqui Ecosystem projects use a combination of the CC0 copyright waiver and a patent waiver
+* all code contributions must come from GitHub users who have signed the AUTHORS file by adding themselves to it using a git commit by to their GitHub user
+* if you work for an employer or client who has an IP claim on work you do it is your responsibility to get clearance from them; if you have signed an agreement assigning copyright or patent rights you should also sign an agreement that any works contributed are an exception to that
 
 High quality issues contain adequate information to quickly and easily understand and reproduce. The same applies to pull requests. Issues that can't be reproduced won't be fixed. Pull requests that can't be tested won't be merged.
 
 As with any open source project it is a volunteer (unpaid) effort to research and fix issues, and sometimes even more effort to research, test, and offer feedback on pull requests. The easier you make it to understand, reproduce, and test your issue or pull request the more likely it is to be resolved in a timely manner (or at all).
 
-## Information to Include for Bugs and General Issues
+## Bugs and General Issues
 
 All issues and pull requests should include this information.
 
@@ -59,4 +65,6 @@ All issues and pull requests should include this information.
 
 It is okay to describe why you think this is happening and what you think could be done to fix it, but please understand that a moderator will never accept your explanation and act on it without reproducing the issue, doing whatever is needed to fix it, and testing the result.
 
+## New Features
 
+The information needed to implement new features varies a lot more from feature to feature than for bugs and general issues so what we need is much more fluid. The key for new features is describing context. If you haven't yet read the Introduction => Context section near the top of this document please do so now.
