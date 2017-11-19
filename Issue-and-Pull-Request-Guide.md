@@ -19,9 +19,9 @@ Moderators have a number of concerns to consider for each issue and pull request
 ### Backward Compatibility
 
 * basically, don't break existing functionality
-* in the Moqui Ecosystem there are various projects at the framework, business artifact, and application levels and changes made need to respect other code (or artifacts) that use it
+* in the Moqui Ecosystem there are various projects at the framework, business artifact, application, and integration levels and changes made need to respect other code (or artifacts) that use it
 * in some cases to fix an issue or support new functionality backwards compatibility cannot be maintained
-* if non-backward compatible changes are necessary they need to be mentioned in release notes and higher level code and artifacts (possible in other repositories in the ecosystem) need to be updated for the change
+* if non-backward compatible changes are necessary they need to be mentioned in release notes and higher level code and artifacts (possibly in other repositories in the ecosystem) need to be updated for the change
 
 ### Intellectual Property
 
@@ -67,4 +67,9 @@ It is okay to describe why you think this is happening and what you think could 
 
 ## New Features
 
-The information needed to implement new features varies a lot more from feature to feature than for bugs and general issues so what we need is much more fluid. The key for new features is describing context. If you haven't yet read the Introduction => Context section near the top of this document please do so now.
+The information needed to implement new features varies a lot more from feature to feature than for bugs and general issues so what we need is more fluid. The key for new features is describing context. If you haven't yet read the Introduction => Context section near the top of this document please do so now.
+
+Before suggesting a new feature please do research on existing and related functionality that already exists, and reference it in your request. This can be helpful to establish context and is an opportunity to describe what you need in terms of how it varies from what already exists. This is critical if the new feature is an enhancement to existing functionality, and is helpful even if it is entirely new.
+
+If you want to contribute large and complex new features it is often best to first implement them in a separate component that can be deployed as an add on, even if the intention is to add it to an existing component such as mantle-usl, SimpleScreens, PopCommerce, etc. The framework picks up services in any component, and even screens can be mounted in the screen tree of existing applications using database records.
+
