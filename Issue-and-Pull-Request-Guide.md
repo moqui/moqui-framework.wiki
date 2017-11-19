@@ -32,23 +32,30 @@ As with any open source project it is a volunteer (unpaid) effort to research an
 
 All issues and pull requests should include this information.
 
-1. Steps to Reproduce
-  * keep this as short as possible, and as easy to do as possible by reproducing your own issue with current code from a Moqui Ecosystem repository; even if small changes are needed to a screen, service, etc this makes easier to reproduce than trying to incorporate custom code with all sorts of dependencies
-  * which Moqui components are you using and which versions (release number or date of last git pull)?
-  * which configuration changes are needed to reproduce the issue?
-  * which code (artifact) changes are needed to reproduce the issue?
-  * if applicable describe user interactions including: 
-    * specific URLs (with path and parameter, preferably from localhost as in a dev/test environment)
-    * specific links, button, etc labels
-    * specific data entered
-  * if applicable include full system interactions such as curl commands for REST requests
-2. What Happened
-  * describe the current behavior you observed
-  * include all error message text (copy from browser or log and paste into the issue or pull request)
-  * attach a log file or section from the log if applicable
-  * use screen shots ONLY if the text cannot be pasted into the issue, for example to show how something is displayed in a browser than can't be expressed in plain text
-3. What Should Have Happened
-  * describe the difference between what you observed and what should have happened
+### 1. Steps to Reproduce
+
+* keep this as short as possible, and as easy to do as possible by reproducing your own issue with current code from a Moqui Ecosystem repository; even if small changes are needed to a screen, service, etc this makes easier to reproduce than trying to incorporate custom code with all sorts of dependencies
+* which Moqui components are you using and which versions (release number or date of last git pull)?
+* which configuration changes are needed to reproduce the issue?
+* which code (artifact) changes are needed to reproduce the issue?
+* if applicable describe user interactions including: 
+  * specific URLs (with path and parameter, preferably from localhost as in a dev/test environment)
+  * specific links, button, etc labels
+  * specific data entered
+* if applicable include full system interactions such as curl commands for REST requests
+
+### 2. What Happened
+
+* describe the current behavior you observed
+* include all error message text (copy from browser or log and paste into the issue or pull request)
+* attach a log file or section from the log if applicable
+* use screen shots ONLY if the text cannot be pasted into the issue, for example to show how something is displayed in a browser than can't be expressed in plain text
+
+### 3. What Should Have Happened
+
+* describe the difference between what you observed and what should have happened
+* describing the difference instead of what you expected makes it easier to understand and less likely that follow up questions will be needed
+* as applicable include specific output, database values, etc
 
 It is okay to describe why you think this is happening and what you think could be done to fix it, but please understand that a moderator will never accept your explanation and act on it without reproducing the issue, doing whatever is needed to fix it, and testing the result.
 
