@@ -17,7 +17,11 @@ That's all great, but what do I get from contributing?
   * business application are too large and complex for any individual to fully understand and effectively work on alone
   * even if your project or product is well funded you could never hire as many people as participate in and contribute to open source projects
   * whether working as an individual or part of a team when you work with other contributors you are part of a much larger team whose expertise and efforts you can benefit from
-
+* **Influence**
+  * the open source tools, reusable artifacts, and applications are constantly being improved and expanded
+  * by contributing you can influence the approach to handling specific requirements or even add automated tests to make sure the critical functionality you rely on continue to work how you need it to over time
+  * in many cases small changes to tools or reusable business artifacts (services, etc) can make it much easier to do what you need to and make the solution easier to maintain that writing something custom
+  * while much of the new functionality over time comes from sponsored development many improvements and new features are added based on community feedback and contributions
 
 ## Getting Started
 
